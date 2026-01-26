@@ -1,0 +1,137 @@
+{
+    "apps": [
+        {
+            "name": "RuStore",
+            "description": "Российский магазин приложений",
+            "developerName": "VK",
+            "apkName": "rustore"
+        },
+        {
+            "name": "MacroDroid",
+            "description": "Приложение для создания «макросов» — набора правил триггеров и действий, которые выполняются автоматически, без необходимости программирования",
+            "developerName": "ArloSoft",
+            "apkName": "macrodroid"
+        },
+        {
+            "name": "MacroDroid Helper",
+            "description": "Дополнение для macrodroid",
+            "developerName": "ArloSoft",
+            "apkName": "macrodroid_helper"
+        },
+        {
+            "name": "Google Диск",
+            "description": "Облачное хранилище Google",
+            "developerName": "Google",
+            "apkName": "google_disk"
+        },
+        {
+            "name": "Яндекс Диск",
+            "description": "Облачное хранилище Яндекс",
+            "developerName": "Yandex",
+            "apkName": "yandex_disk"
+        },
+        {
+            "name": "Дуся Ассистент",
+            "description": "Голосовое управление РАБОТАЕТ ТОЛЬКО ПРИ НАЛИЧИИ ИНТЕРНЕТА",
+            "developerName": "UseYoVoice",
+            "apkName": "dusya"
+        },
+        {
+            "name": "Jarvis",
+            "description": "Автономное оффлайн голосовое управлением Jarvis, которое работает без GIB и MD. Нужно установить ОДНО приложение, чтобы получить голосовое управление ВСЕМИ функциями авто. Не конфликтует с голосовым помощником ЯН\\ЯК Алисой. Необходимо дать все права, включая спец возможности.",
+            "developerName": "Andrew",
+            "apkName": "jarvis"
+        },
+        {
+            "name": "GPS Радар",
+            "description": "Радар",
+            "apkName": "radar"
+        },
+        {
+            "name": "File Manager ++",
+            "description": "Файловый менеджер ФМ+ для удобной работы с файлами",
+            "apkName": "file_manager_plus_plus"
+        },
+        {
+            "name": "GInputBridge",
+            "description": "Настройка кнопок руля управления медиа в установленных приложениях",
+            "developerName": "Salat",
+            "apkName": "ginputbridge"
+        },
+        {
+            "name": "GSplit",
+            "description": "Разделение экрана",
+            "developerName": "Salat",
+            "apkName": "gsplit"
+        },
+        {
+            "name": "GMediaHud",
+            "description": "Вывод информации о треке на приборку",
+            "developerName": "Salat",
+            "apkName": "gmediahub"
+        },
+        {
+            "name": "Navi",
+            "description": "Навигатор, адаптированный под лисяны",
+            "apkName": "navi"
+        },
+        {
+            "name": "Link TV",
+            "description": "Телевизор с большим выбором каналов",
+            "apkName": "ottplas"
+        },
+        {
+            "name": "AutoKit",
+            "description": "Программа и серия устройств от компании CarlinKit, которые позволяют добавить беспроводные функции Apple CarPlay и Android Auto в автомобили с штатной или дополнительной Android-магнитолой, превращая её в полноценный мультимедийный центр",
+            "apkName": "autokit"
+        },
+        {
+            "name": "HUD Speed",
+            "description": "Программа для вывода на экран ГУ предупреждений о камерах и.т.д",
+            "apkName": "hud_speed"
+        },
+        {
+            "name": "ADB Shell",
+            "description": "ADB Функции",
+            "apkName": "adb_shell"
+        },
+        {
+            "name": "MSnow",
+            "description": "Ещё как Вишенка на торте приложение от моджароводов. Снежинки на рабочем столе. Устанавливается приложение и выводится либо скрипт, либо ярлык активити приложения на запуск. И новогодние \uD83C\uDF84 настроение вам обеспечено.",
+            "apkName": "msnow"
+        },
+        {
+            "name": "QuickHV",
+            "description": "Приложение для удобного управления климатом",
+            "apkName": "quickhv",
+            "developerName": "Spywer"
+        },
+        {
+            "name": "Botton",
+            "description": "Приложение для... всего. Комбайн из очень многих настроек и дополнений для ГУ",
+            "developerName": "RamazanovS",
+            "apkName": "botton"
+        },
+        {
+            "name": "ByeByeDPI",
+            "description": "Бесплатная программа с открытым исходным кодом, созданная для обхода систем глубокого анализа пакетов DPI и снятия ограничений доступа к заблокированным сайтам и сервисам, работающая как локальный прокси или VPN, которая «маскирует» трафик, чтобы он проскакивал мимо фильтров провайдеров, не скрывая при этом IP-адрес. Программа модифицирует пакеты данных, чтобы они выглядели как легитимный трафик",
+            "apkName": "bye_bye_dpi",
+            "developerName": "romanvht"
+        },
+        {
+            "name": "DebugM",
+            "description": "DebugM",
+            "apkName": "debugm"
+        },
+        {
+            "name": "MConfig",
+            "description": "MConfig",
+            "apkName": "mconfig"
+        },
+        {
+            "name": "Vivid",
+            "description": "Программа для настройки и управления жестами экрана",
+            "apkName": "vivid"
+        }
+    ]
+}

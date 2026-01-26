@@ -1,0 +1,2 @@
+## I am **not** a developer of the applications located in this repository.
+This repository was created to store and distribute user-friendly applications for Geely Atlas through my personal application.
