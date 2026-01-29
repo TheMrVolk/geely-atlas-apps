@@ -1,137 +1,227 @@
 {
     "apps": [
         {
+            "id": "rustore",
             "name": "RuStore",
             "description": "Российский магазин приложений",
             "developerName": "VK",
-            "apkName": "rustore"
+            "version": {
+                "name": "1.39.0.1",
+                "code": 103901
+            }
         },
         {
+            "id": "macrodroid",
             "name": "MacroDroid",
             "description": "Приложение для создания «макросов» — набора правил триггеров и действий, которые выполняются автоматически, без необходимости программирования",
             "developerName": "ArloSoft",
-            "apkName": "macrodroid"
+            "version": {
+                "name": "5.55.4",
+                "code": 855000004
+            }
         },
         {
+            "id": "macrodroid_helper",
             "name": "MacroDroid Helper",
             "description": "Дополнение для macrodroid",
             "developerName": "ArloSoft",
-            "apkName": "macrodroid_helper"
+            "version": {
+                "name": "1.14",
+                "code": 14
+            }
         },
         {
+            "id": "google_disk",
             "name": "Google Диск",
             "description": "Облачное хранилище Google",
             "developerName": "Google",
-            "apkName": "google_disk"
+            "version": {
+                "name": "2.25.497.0.all.alldpi",
+                "code": 214266334
+            }
         },
         {
+            "id": "yandex_disk",
             "name": "Яндекс Диск",
             "description": "Облачное хранилище Яндекс",
             "developerName": "Yandex",
-            "apkName": "yandex_disk"
+            "version": {
+                "name": "6.47.0",
+                "code": 647000
+            }
         },
         {
+            "id": "dusya",
             "name": "Дуся Ассистент",
             "description": "Голосовое управление РАБОТАЕТ ТОЛЬКО ПРИ НАЛИЧИИ ИНТЕРНЕТА",
             "developerName": "UseYoVoice",
-            "apkName": "dusya"
+            "version": {
+                "name": "2.2.1",
+                "code": 22100
+            }
         },
         {
+            "id": "jarvis",
             "name": "Jarvis",
             "description": "Автономное оффлайн голосовое управлением Jarvis, которое работает без GIB и MD. Нужно установить ОДНО приложение, чтобы получить голосовое управление ВСЕМИ функциями авто. Не конфликтует с голосовым помощником ЯН\\ЯК Алисой. Необходимо дать все права, включая спец возможности.",
             "developerName": "Andrew",
-            "apkName": "jarvis"
+            "version": {
+                "name": "2.3",
+                "code": 251207
+            }
         },
         {
+            "id": "radar",
             "name": "GPS Радар",
             "description": "Радар",
-            "apkName": "radar"
+            "version": {
+                "name": "51.0 BETA-1",
+                "code": 51000002
+            }
         },
         {
+            "id": "file_manager_plus_plus",
             "name": "File Manager ++",
             "description": "Файловый менеджер ФМ+ для удобной работы с файлами",
-            "apkName": "file_manager_plus_plus"
+            "developerName": "File Manager Plus",
+            "version": {
+                "name": "3.5.4",
+                "code": 2103054
+            }
         },
         {
+            "id": "ginputbridge",
             "name": "GInputBridge",
             "description": "Настройка кнопок руля управления медиа в установленных приложениях",
             "developerName": "Salat",
-            "apkName": "ginputbridge"
+            "version": {
+                "name": "3.2",
+                "code": 1294
+            }
         },
         {
+            "id": "gsplit",
             "name": "GSplit",
             "description": "Разделение экрана",
             "developerName": "Salat",
-            "apkName": "gsplit"
+            "version": {
+                "name": "2.0.1-Direct",
+                "code": 20100
+            }
         },
         {
+            "id": "gmediahud",
             "name": "GMediaHud",
             "description": "Вывод информации о треке на приборку",
             "developerName": "Salat",
-            "apkName": "gmediahub"
+            "version": {
+                "name": "1.5",
+                "code": 1420
+            }
         },
         {
+            "id": "navi",
             "name": "Navi",
             "description": "Навигатор, адаптированный под лисяны",
-            "apkName": "navi"
+            "developerName": "Yandex",
+            "version": {
+                "name": "17.2.0",
+                "code": 736632110
+            }
         },
         {
+            "id": "link_tv",
             "name": "Link TV",
             "description": "Телевизор с большим выбором каналов",
-            "apkName": "ottplas"
+            "developerName": "Ottplayer",
+            "version": {
+                "name": "1.03",
+                "code": 103
+            }
         },
         {
+            "id": "autokit",
             "name": "AutoKit",
             "description": "Программа и серия устройств от компании CarlinKit, которые позволяют добавить беспроводные функции Apple CarPlay и Android Auto в автомобили с штатной или дополнительной Android-магнитолой, превращая её в полноценный мультимедийный центр",
-            "apkName": "autokit"
+            "version": {
+                "name": "2024.01.24.1743",
+                "code": 2112232222
+            }
         },
         {
+            "id": "hud_speed",
             "name": "HUD Speed",
             "description": "Программа для вывода на экран ГУ предупреждений о камерах и.т.д",
-            "apkName": "hud_speed"
+            "version": {
+                "name": "73.2",
+                "code": 73002001
+            }
         },
         {
+            "id": "adb_shell",
             "name": "ADB Shell",
             "description": "ADB Функции",
-            "apkName": "adb_shell"
+            "version": {
+                "name": "6.3b",
+                "code": 6302
+            }
         },
         {
-            "name": "MSnow",
-            "description": "Ещё как Вишенка на торте приложение от моджароводов. Снежинки на рабочем столе. Устанавливается приложение и выводится либо скрипт, либо ярлык активити приложения на запуск. И новогодние \uD83C\uDF84 настроение вам обеспечено.",
-            "apkName": "msnow"
-        },
-        {
+            "id": "quickhv",
             "name": "QuickHV",
             "description": "Приложение для удобного управления климатом",
-            "apkName": "quickhv",
-            "developerName": "Spywer"
+            "developerName": "Spywer",
+            "version": {
+                "name": "1.3.7",
+                "code": 1
+            }
         },
         {
+            "id": "botton",
             "name": "Botton",
             "description": "Приложение для... всего. Комбайн из очень многих настроек и дополнений для ГУ",
             "developerName": "RamazanovS",
-            "apkName": "botton"
+            "version": {
+                "name": "1.2",
+                "code": 3
+            }
         },
         {
+            "id": "bye_bye_dpi",
             "name": "ByeByeDPI",
             "description": "Бесплатная программа с открытым исходным кодом, созданная для обхода систем глубокого анализа пакетов DPI и снятия ограничений доступа к заблокированным сайтам и сервисам, работающая как локальный прокси или VPN, которая «маскирует» трафик, чтобы он проскакивал мимо фильтров провайдеров, не скрывая при этом IP-адрес. Программа модифицирует пакеты данных, чтобы они выглядели как легитимный трафик",
-            "apkName": "bye_bye_dpi",
-            "developerName": "romanvht"
+            "developerName": "romanvht",
+            "version": {
+                "name": "1.6.6",
+                "code": 1660
+            }
         },
         {
+            "id": "debugm",
             "name": "DebugM",
             "description": "DebugM",
-            "apkName": "debugm"
+            "version": {
+                "name": "1.2.0_Atlas",
+                "code": 120
+            }
         },
         {
+            "id": "mconfig",
             "name": "MConfig",
             "description": "MConfig",
-            "apkName": "mconfig"
+            "version": {
+                "name": "0.103",
+                "code": 1
+            }
         },
         {
+            "id": "vivid",
             "name": "Vivid",
             "description": "Программа для настройки и управления жестами экрана",
-            "apkName": "vivid"
+            "version": {
+                "name": "3.5.8",
+                "code": 133
+            }
         }
     ]
 }
