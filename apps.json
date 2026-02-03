@@ -5,6 +5,7 @@
             "name": "RuStore",
             "description": "Российский магазин приложений",
             "developerName": "VK",
+            "packageName": "ru.rustore",
             "version": {
                 "name": "1.39.0.1",
                 "code": 103901
@@ -15,6 +16,7 @@
             "name": "MacroDroid",
             "description": "Приложение для создания «макросов» — набора правил триггеров и действий, которые выполняются автоматически, без необходимости программирования",
             "developerName": "ArloSoft",
+            "packageName": "com.arlosoft.macrodroid",
             "version": {
                 "name": "5.55.4",
                 "code": 855000004
@@ -25,6 +27,7 @@
             "name": "MacroDroid Helper",
             "description": "Дополнение для macrodroid",
             "developerName": "ArloSoft",
+            "packageName": "com.arlosoft.macrodroid.helper",
             "version": {
                 "name": "1.14",
                 "code": 14
@@ -35,6 +38,7 @@
             "name": "Google Диск",
             "description": "Облачное хранилище Google",
             "developerName": "Google",
+            "packageName": "com.google.android.apps.docs",
             "version": {
                 "name": "2.25.497.0.all.alldpi",
                 "code": 214266334
@@ -45,6 +49,7 @@
             "name": "Яндекс Диск",
             "description": "Облачное хранилище Яндекс",
             "developerName": "Yandex",
+            "packageName": "ru.yandex.disk",
             "version": {
                 "name": "6.47.0",
                 "code": 647000
@@ -55,6 +60,7 @@
             "name": "Дуся Ассистент",
             "description": "Голосовое управление РАБОТАЕТ ТОЛЬКО ПРИ НАЛИЧИИ ИНТЕРНЕТА",
             "developerName": "UseYoVoice",
+            "packageName": "com.dusiassistant",
             "version": {
                 "name": "2.2.1",
                 "code": 22100
@@ -65,6 +71,7 @@
             "name": "Jarvis",
             "description": "Автономное оффлайн голосовое управлением Jarvis, которое работает без GIB и MD. Нужно установить ОДНО приложение, чтобы получить голосовое управление ВСЕМИ функциями авто. Не конфликтует с голосовым помощником ЯН\\ЯК Алисой. Необходимо дать все права, включая спец возможности.",
             "developerName": "Andrew",
+            "packageName": "org.jarvis",
             "version": {
                 "name": "2.3",
                 "code": 251207
@@ -74,6 +81,7 @@
             "id": "radar",
             "name": "GPS Радар",
             "description": "Радар",
+            "packageName": "air.StrelkaSDFREE",
             "version": {
                 "name": "51.0 BETA-1",
                 "code": 51000002
@@ -84,6 +92,7 @@
             "name": "File Manager ++",
             "description": "Файловый менеджер ФМ+ для удобной работы с файлами",
             "developerName": "File Manager Plus",
+            "packageName": "com.alphainventor.filemanager",
             "version": {
                 "name": "3.5.4",
                 "code": 2103054
@@ -94,6 +103,7 @@
             "name": "GInputBridge",
             "description": "Настройка кнопок руля управления медиа в установленных приложениях",
             "developerName": "Salat",
+            "packageName": "com.salat.gbinder",
             "version": {
                 "name": "3.2",
                 "code": 1294
@@ -104,6 +114,7 @@
             "name": "GSplit",
             "description": "Разделение экрана",
             "developerName": "Salat",
+            "packageName": "com.salat.gsplit",
             "version": {
                 "name": "2.0.1-Direct",
                 "code": 20100
@@ -114,6 +125,7 @@
             "name": "GMediaHud",
             "description": "Вывод информации о треке на приборку",
             "developerName": "Salat",
+            "packageName": "com.salat.gmediahud",
             "version": {
                 "name": "1.5",
                 "code": 1420
@@ -124,6 +136,7 @@
             "name": "Navi",
             "description": "Навигатор, адаптированный под лисяны",
             "developerName": "Yandex",
+            "packageName": "ru.yandex.yandexnavi",
             "version": {
                 "name": "17.2.0",
                 "code": 736632110
@@ -134,6 +147,7 @@
             "name": "Link TV",
             "description": "Телевизор с большим выбором каналов",
             "developerName": "Ottplayer",
+            "packageName": "com.ottplay.ottplas",
             "version": {
                 "name": "1.03",
                 "code": 103
@@ -143,6 +157,7 @@
             "id": "autokit",
             "name": "AutoKit",
             "description": "Программа и серия устройств от компании CarlinKit, которые позволяют добавить беспроводные функции Apple CarPlay и Android Auto в автомобили с штатной или дополнительной Android-магнитолой, превращая её в полноценный мультимедийный центр",
+            "packageName": "com.carlinkit.auto",
             "version": {
                 "name": "2024.01.24.1743",
                 "code": 2112232222
@@ -152,6 +167,7 @@
             "id": "hud_speed",
             "name": "HUD Speed",
             "description": "Программа для вывода на экран ГУ предупреждений о камерах и.т.д",
+            "packageName": "air.StrelkaHUDFREE",
             "version": {
                 "name": "73.2",
                 "code": 73002001
@@ -161,6 +177,7 @@
             "id": "adb_shell",
             "name": "ADB Shell",
             "description": "ADB Функции",
+            "packageName": "com.ADBPlugin",
             "version": {
                 "name": "6.3b",
                 "code": 6302
@@ -171,19 +188,21 @@
             "name": "QuickHV",
             "description": "Приложение для удобного управления климатом",
             "developerName": "Spywer",
+            "packageName": "com.spywer.fastclimatcontrol",
             "version": {
                 "name": "1.3.7",
                 "code": 1
             }
         },
         {
-            "id": "botton",
-            "name": "Botton",
+            "id": "button",
+            "name": "Button",
             "description": "Приложение для... всего. Комбайн из очень многих настроек и дополнений для ГУ",
             "developerName": "RamazanovS",
+            "packageName": "com.aleksan.button",
             "version": {
-                "name": "1.2",
-                "code": 3
+                "name": "1.3.1",
+                "code": 6
             }
         },
         {
@@ -191,6 +210,7 @@
             "name": "ByeByeDPI",
             "description": "Бесплатная программа с открытым исходным кодом, созданная для обхода систем глубокого анализа пакетов DPI и снятия ограничений доступа к заблокированным сайтам и сервисам, работающая как локальный прокси или VPN, которая «маскирует» трафик, чтобы он проскакивал мимо фильтров провайдеров, не скрывая при этом IP-адрес. Программа модифицирует пакеты данных, чтобы они выглядели как легитимный трафик",
             "developerName": "romanvht",
+            "packageName": "io.github.romanvht.byedpi",
             "version": {
                 "name": "1.6.6",
                 "code": 1660
@@ -200,6 +220,7 @@
             "id": "debugm",
             "name": "DebugM",
             "description": "DebugM",
+            "packageName": "debug.monjaro",
             "version": {
                 "name": "1.2.0_Atlas",
                 "code": 120
@@ -209,6 +230,7 @@
             "id": "mconfig",
             "name": "MConfig",
             "description": "MConfig",
+            "packageName": "ru.monjaro.mconfig",
             "version": {
                 "name": "0.103",
                 "code": 1
@@ -218,9 +240,54 @@
             "id": "vivid",
             "name": "Vivid",
             "description": "Программа для настройки и управления жестами экрана",
+            "packageName": "com.ivianuu.oneplusgestures",
             "version": {
                 "name": "3.5.8",
                 "code": 133
+            }
+        },
+        {
+            "id": "atlas_settings",
+            "name": "Atlas Settings",
+            "description": "Приложение для расширенной настройки, здесь собраны разные настройки что делались через макродройд и adb, mock gps, vpn для визуализации чтоб видно было чего есть, плюс доступна консоль для ввода shell команд, если вдруг чего надо, а этого нет. Для части настоек нужен GInputBridge",
+            "developerName": "Spywer",
+            "packageName": "com.spywer.atlassettings",
+            "version": {
+                "name": "1.0.7",
+                "code": 1
+            }
+        },
+        {
+            "id": "seat_settings",
+            "name": "Seat Settings",
+            "description": "Приложение для регулировки водительского и пассажирского сидения. Водительское сидение с 4 ячейками памяти, название которых можно редактировать при клике по названию, память независима от китайских и прочих. Примерное положение показывается в анимации. Кнопка по центру двигает сидение в центральную позицию. Поясничный подпор не проверял, он не имеет памяти. В настройках можно включить или выключить скрытие системного диалога сохранения. Пассажирское только регулировка, анимация для визуализации процесса.",
+            "developerName": "Spywer",
+            "packageName": "com.spywer.seatsettings",
+            "version": {
+                "name": "1.1.3",
+                "code": 1
+            }
+        },
+        {
+            "id": "music_widget",
+            "name": "Music Widget",
+            "description": "Виджет музыкальных проигрывателей, имеется 4 вида (горизонтальный, вертикальный, компактный, круглый), отображение в статус баре. Можно включить/выключить отображение как в статус баре, так и основного виджета. Их можно перемещать по экрану, закрепить позицию, а так же отображать только на главной или везде. Поддерживаются все плееры что работают с медиасессией, в том числе Bluetooth (но у него кнопки вперёд назад не работают), штатное радио нет. Имеется тёмная и светлая темы",
+            "developerName": "Spywer",
+            "packageName": "com.spywer.musicwidget",
+            "version": {
+                "name": "1.1.0",
+                "code": 1
+            }
+        },
+        {
+            "id": "scs",
+            "name": "SCS",
+            "description": "Smart Control Service",
+            "developerName": "Kirill",
+            "packageName": "com.example.climateseats",
+            "version": {
+                "name": "1.23.20260123.336",
+                "code": 336
             }
         }
     ]
